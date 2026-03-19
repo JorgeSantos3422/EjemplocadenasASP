@@ -1,0 +1,177 @@
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\Sesión state.dll.config
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\Sesión state.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\Sesión state.pdb
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\csc.exe
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\csc.exe.config
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\csc.rsp
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\csi.exe
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\csi.exe.config
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\csi.rsp
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.AppContext.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Console.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.IO.Compression.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Net.Http.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Net.Sockets.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.ValueTuple.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Xml.XPath.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\vbc.exe.config
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\vbc.rsp
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\Sesión state\Sesión state\obj\Debug\Sesión state.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Sesión state\Sesión state\obj\Debug\Sesión state.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Sesión state\Sesión state\obj\Debug\Sesi_n s.51D828D5.Up2Date
+C:\Users\User\Desktop\Sesión state\Sesión state\obj\Debug\Sesión state.dll
+C:\Users\User\Desktop\Sesión state\Sesión state\obj\Debug\Sesión state.pdb
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\Sesión state.dll.config
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\Sesión state.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\Sesión state.pdb
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\csc.exe
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\csc.exe.config
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\csc.rsp
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\csi.exe
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\csi.exe.config
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\csi.rsp
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.AppContext.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Console.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.IO.Compression.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Net.Http.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.ValueTuple.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\vbc.exe
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\vbc.exe.config
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\vbc.rsp
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\VBCSCompiler.exe
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\obj\Debug\Sesión state.csproj.AssemblyReference.cache
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\obj\Debug\Sesión state.csproj.CoreCompileInputs.cache
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\obj\Debug\Sesi_n s.51D828D5.Up2Date
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\obj\Debug\Sesión state.dll
+C:\Users\Adriana\Desktop\PRACTICA 3\ASPX\Sesión state\Sesión state\obj\Debug\Sesión state.pdb
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\Sesión state.dll.config
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\Sesión state.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\Sesión state.pdb
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\csc.exe
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\csc.exe.config
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\csc.rsp
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\csi.exe
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\csi.exe.config
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\csi.rsp
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.AppContext.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Console.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.IO.Compression.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Net.Http.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Net.Sockets.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.ValueTuple.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Xml.XPath.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\vbc.exe
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\vbc.exe.config
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\vbc.rsp
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\VBCSCompiler.exe
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\obj\Debug\Sesión state.csproj.AssemblyReference.cache
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\obj\Debug\Sesión state.csproj.CoreCompileInputs.cache
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\obj\Debug\Sesi_n s.51D828D5.Up2Date
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\obj\Debug\Sesión state.dll
+C:\Users\MINEDUCYT\Desktop\Profe arcides\Practica3\Asp Ejercicios\Sesión state\Sesión state\obj\Debug\Sesión state.pdb
